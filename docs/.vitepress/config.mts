@@ -20,6 +20,7 @@ export default defineConfig({
         text: '第一部分：基础',
         items: [
           { text: '第 1 章 LLM 入门', link: '/part1/ch01-llm-intro' },
+          { text: '第 2 章 推理入门', link: '/part1/ch02-inference-intro' },
         ],
       },
     ],
