@@ -21,6 +21,7 @@ export default defineConfig({
         items: [
           { text: '第 1 章 LLM 入门', link: '/part1/ch01-llm-intro' },
           { text: '第 2 章 推理入门', link: '/part1/ch02-inference-intro' },
+          { text: '第 3 章 GPU 入门', link: '/part1/ch03-gpu-intro' },
         ],
       },
     ],
